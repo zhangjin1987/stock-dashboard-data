@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 16:11:41",
+  "generated_at": "2026-12-28 16:16:50",
   "source": "WORKBUDDY 统一投资数据库 (NeoData / 腾讯自选股 / 通达信 实拉)",
   "levels_rule": "动态买卖点每日 17:15 按最新收盘价重算，且按【个股实际波动率 ATR14 + MA10 支撑 + 计划位】自适应：止损宽度=低波动 7%/中波动 10%/高波动 13%（不低于原硬止损，站上 MA10 抬至其下 1.5%）；目标=纪律B +8% 上限（高波动放宽至 +10%/+12%，且不低于自动化计划目标）。",
   "account": {
@@ -31247,13 +31247,13 @@
           "note": ""
         }
       },
-      "industry": "贵金属",
+      "industry": "工业金属",
       "sector": "有色金属-贵金属-黄金",
       "intro": "紫金矿业集团股份有限公司是一家在全球范围内从事金属矿产资源勘查和开发为主、上海A股(601899.SH)和香港H股(2899.HK)两地整体上市的大型跨国矿业集团。在以营收、利润、资产和市值多维度指标综合排名的《福布斯》…",
       "org_name": "紫金矿业集团股份有限公司",
-      "ind_rank_pct": 15.3,
+      "ind_rank_pct": 19.0,
       "ind_level": "强",
-      "ind_ret20": -5.16
+      "ind_ret20": -5.4
     },
     {
       "code": "sh600276",
@@ -74755,13 +74755,10 @@
           "note": ""
         }
       },
-      "industry": "化学制药",
+      "industry": "",
       "sector": "医药生物-生物医药-生物医药",
       "intro": "上海复星医药(集团)股份有限公司(股票代码:600196.SH;02196.HK)成立于1994年,是一家创新驱动的全球化医药健康产业集团。我们以“让每个家庭乐享健康”为使命,深耕制药业务,以创新药为发展重点,直接运营医…",
-      "org_name": "上海复星医药(集团)股份有限公司",
-      "ind_rank_pct": 30.0,
-      "ind_level": "中性",
-      "ind_ret20": -6.18
+      "org_name": "上海复星医药(集团)股份有限公司"
     },
     {
       "code": "sh605016",
@@ -75190,13 +75187,10 @@
           "note": ""
         }
       },
-      "industry": "化学制品",
+      "industry": "",
       "sector": "食品饮料-食品-食品综合",
       "intro": "山东百龙创园生物科技股份有限公司成立于2005年12月30日,公司是集产、学、研于一体以生物工程为主导产业的国家高新技术企业,2021年4月21日,公司成功登陆上交所A股主板市场。“中国功能糖城”的旗舰企业、是全球功能糖…",
-      "org_name": "山东百龙创园生物科技股份有限公司",
-      "ind_rank_pct": 32.3,
-      "ind_level": "中性",
-      "ind_ret20": -6.3
+      "org_name": "山东百龙创园生物科技股份有限公司"
     },
     {
       "code": "sz.300105",
@@ -76057,13 +76051,10 @@
           "note": ""
         }
       },
-      "industry": "计算机设备",
+      "industry": "",
       "sector": "信息技术-计算机硬件-PC、服务器及硬件",
       "intro": "浙江大华技术股份有限公司,是全球领先的以视频为核心的智慧物联解决方案提供商和运营服务商。围绕城市、企业的数智化创新与转型,从智能到融合智能,公司深入践行DahuaThink#2.0战略,推动城市业务从改善城市管理到城市高…",
-      "org_name": "浙江大华技术股份有限公司",
-      "ind_rank_pct": 8.7,
-      "ind_level": "强",
-      "ind_ret20": -4.7
+      "org_name": "浙江大华技术股份有限公司"
     },
     {
       "code": "sh603903",
@@ -76492,13 +76483,10 @@
           "note": ""
         }
       },
-      "industry": "环境治理",
+      "industry": "",
       "sector": "公用事业-环保-环保",
       "intro": "中持水务股份有限公司(中持股份,603903SH)是一家创新型的综合环境服务商,以“创造安全、舒适、可持续的环境”为使命。公司致力于通过内生及外延式增长,不断增加业务内容,以期构成完整的城乡环境价值创造体系,为区域环境建…",
-      "org_name": "中持水务股份有限公司",
-      "ind_rank_pct": 28.0,
-      "ind_level": "中性",
-      "ind_ret20": -6.11
+      "org_name": "中持水务股份有限公司"
     },
     {
       "code": "sz000625",
@@ -77362,13 +77350,10 @@
           "note": ""
         }
       },
-      "industry": "风电设备",
+      "industry": "",
       "sector": "机械设备-通用设备-基础件",
       "intro": "江阴市恒润重工股份有限公司(SH603985)成立于2003年7月,是一家能够为客户提供设计、锻造、精加工一站式服务的精密机械制造商。恒润股份致力于打造具有国际知名度的高端精密机械制造商,已经与德国西门子、美国GE、美国…",
-      "org_name": "江阴市恒润重工股份有限公司",
-      "ind_rank_pct": 51.3,
-      "ind_level": "中性",
-      "ind_ret20": -7.83
+      "org_name": "江阴市恒润重工股份有限公司"
     },
     {
       "code": "sh600019",
@@ -78240,13 +78225,10 @@
           "note": ""
         }
       },
-      "industry": "工业金属",
+      "industry": "",
       "sector": "有色金属-基本金属-铝",
       "intro": "新疆众和股份有限公司,铝基新材料产业的技术引领者和全球供应商,于1958年建厂,是国家战略性新材料产业的核心骨干、中国电子元件百强企业,形成了以“能源-氧化铝-电解铝-高纯铝-电子铝箔-电极箔”铝基新材料循环经济产业链为…",
-      "org_name": "新疆众和股份有限公司",
-      "ind_rank_pct": 19.0,
-      "ind_level": "强",
-      "ind_ret20": -5.4
+      "org_name": "新疆众和股份有限公司"
     },
     {
       "code": "sz000538",
@@ -99080,7 +99062,7 @@
   ],
   "daily_pick": {
     "date": "2026-12-28",
-    "generated_at": "2026-12-28 16:03:28",
+    "generated_at": "2026-12-28 16:14:28",
     "verdict": "NO_PICK",
     "reason": "环境闸门关闭：沪深300 defense_check 4/5（≥4 强防守），历史统计该环境下新开仓胜率显著为负（圆桌 9/4-9/10 BUY 次日胜率 33%）。今日不推荐任何标的。（附：L1+L2 实际通过 0 只，个股层面亦无合格标的，双闸门独立否决。）",
     "pick": null,
@@ -99415,104 +99397,88 @@
   },
   "sixfactor_mirror": {
     "start_date": "2026-11-04",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-28",
     "mode": "shadow",
     "capital": 90923.4,
-    "cash": 73028.54149999995,
+    "cash": 70336.85179999995,
     "positions": {
       "sz000877": {
         "shares": 300,
         "entry": 2.25,
         "entry_date": "2026-12-04",
-        "hold_days": 15,
-        "last_px": 1.99,
+        "hold_days": 16,
+        "last_px": 1.84,
         "sell_due": "2027-01-01"
       },
       "sh603818": {
         "shares": 400,
         "entry": 2.67,
         "entry_date": "2026-12-10",
-        "hold_days": 11,
-        "last_px": 2.4,
+        "hold_days": 12,
+        "last_px": 2.39,
         "sell_due": "2027-01-07"
       },
       "sz002047": {
         "shares": 500,
         "entry": 2.08,
         "entry_date": "2026-12-17",
-        "hold_days": 6,
-        "last_px": 1.87,
+        "hold_days": 7,
+        "last_px": 1.9,
         "sell_due": "2027-01-14"
       },
       "sz002506": {
         "shares": 800,
         "entry": 1.47,
         "entry_date": "2026-12-17",
-        "hold_days": 6,
-        "last_px": 1.33,
+        "hold_days": 7,
+        "last_px": 1.37,
         "sell_due": "2027-01-14"
       },
       "sh600935": {
         "shares": 600,
         "entry": 1.76,
         "entry_date": "2026-12-17",
-        "hold_days": 6,
-        "last_px": 1.65,
+        "hold_days": 7,
+        "last_px": 1.66,
         "sell_due": "2027-01-14"
-      },
-      "sz300084": {
-        "shares": 100,
-        "entry": 6.96,
-        "entry_date": "2026-12-17",
-        "hold_days": 6,
-        "last_px": 5.87,
-        "sell_due": "2027-01-14"
-      },
-      "sh600533": {
-        "shares": 700,
-        "entry": 1.52,
-        "entry_date": "2026-12-21",
-        "hold_days": 4,
-        "last_px": 1.22,
-        "sell_due": "2027-01-18"
       },
       "sh600117": {
         "shares": 700,
         "entry": 1.65,
         "entry_date": "2026-12-21",
-        "hold_days": 4,
-        "last_px": 1.52,
+        "hold_days": 5,
+        "last_px": 1.5,
         "sell_due": "2027-01-18"
       },
       "sz300384": {
         "shares": 100,
         "entry": 7.72,
         "entry_date": "2026-12-21",
-        "hold_days": 4,
-        "last_px": 7.35,
+        "hold_days": 5,
+        "last_px": 7.46,
         "sell_due": "2027-01-18"
       },
       "sz000761": {
         "shares": 600,
         "entry": 1.8,
         "entry_date": "2026-12-22",
-        "hold_days": 3,
-        "last_px": 1.67,
+        "hold_days": 4,
+        "last_px": 1.63,
         "sell_due": "2027-01-19"
       },
       "sz000517": {
         "shares": 700,
         "entry": 1.57,
         "entry_date": "2026-12-22",
-        "hold_days": 3,
-        "last_px": 1.46,
+        "hold_days": 4,
+        "last_px": 1.37,
         "sell_due": "2027-01-19"
       },
       "sh600981": {
         "shares": 600,
         "entry": 1.88,
         "entry_date": "2026-12-23",
-        "hold_days": 2,
+        "hold_days": 3,
         "last_px": 1.74,
         "sell_due": "2027-01-20"
       },
@@ -99520,36 +99486,68 @@
         "shares": 100,
         "entry": 10.02,
         "entry_date": "2026-12-23",
-        "hold_days": 2,
-        "last_px": 9.16,
+        "hold_days": 3,
+        "last_px": 9.22,
         "sell_due": "2027-01-20"
       },
       "sz002200": {
         "shares": 200,
         "entry": 4.74,
         "entry_date": "2026-12-24",
-        "hold_days": 1,
-        "last_px": 4.45,
+        "hold_days": 2,
+        "last_px": 4.5,
         "sell_due": "2027-01-21"
       },
       "sz002221": {
         "shares": 300,
         "entry": 3.01,
         "entry_date": "2026-12-25",
-        "hold_days": 0,
-        "last_px": 3.01,
+        "hold_days": 1,
+        "last_px": 2.71,
         "sell_due": "2027-01-22"
       },
       "sz002302": {
         "shares": 300,
         "entry": 3.67,
         "entry_date": "2026-12-25",
-        "hold_days": 0,
-        "last_px": 3.54,
+        "hold_days": 1,
+        "last_px": 3.56,
         "sell_due": "2027-01-22"
+      },
+      "sz000820": {
+        "shares": 600,
+        "entry": 1.77,
+        "entry_date": "2026-12-28",
+        "hold_days": 0,
+        "last_px": 1.86,
+        "sell_due": "2027-01-25"
+      },
+      "sh600807": {
+        "shares": 600,
+        "entry": 1.67,
+        "entry_date": "2026-12-28",
+        "hold_days": 0,
+        "last_px": 1.67,
+        "sell_due": "2027-01-25"
+      },
+      "sz000571": {
+        "shares": 300,
+        "entry": 3.17,
+        "entry_date": "2026-12-28",
+        "hold_days": 0,
+        "last_px": 3.23,
+        "sell_due": "2027-01-25"
+      },
+      "sh600876": {
+        "shares": 200,
+        "entry": 5.12,
+        "entry_date": "2026-12-28",
+        "hold_days": 0,
+        "last_px": 5.18,
+        "sell_due": "2027-01-25"
       }
     },
-    "nav": 87653.54,
+    "nav": 87489.85,
     "nav_history": [
       {
         "date": "2026-11-04",
@@ -99670,6 +99668,10 @@
       {
         "date": "2026-12-25",
         "nav": 87653.54
+      },
+      {
+        "date": "2026-12-28",
+        "nav": 87489.85
       }
     ],
     "closed": [
@@ -100036,126 +100038,171 @@
         "pnl_pct": -25.34,
         "hold_days": 3,
         "reason": "止损 -15%（前收 1.95 ≤ 2.00）"
+      },
+      {
+        "code": "sz300084",
+        "name": "海默科技",
+        "entry_date": "2026-12-17",
+        "exit_date": "2026-12-28",
+        "shares": 100,
+        "entry": 6.96,
+        "exit": 5.85,
+        "pnl": -112.96,
+        "pnl_pct": -16.21,
+        "hold_days": 7,
+        "reason": "止损 -15%（前收 5.87 ≤ 5.92）"
+      },
+      {
+        "code": "sh600533",
+        "name": "栖霞建设",
+        "entry_date": "2026-12-21",
+        "exit_date": "2026-12-28",
+        "shares": 700,
+        "entry": 1.52,
+        "exit": 1.1,
+        "pnl": -296.77,
+        "pnl_pct": -27.86,
+        "hold_days": 5,
+        "reason": "止损 -15%（前收 1.22 ≤ 1.29）"
       }
     ],
     "stats": {
-      "buys": 44,
-      "sells": 28,
-      "closed": 28,
+      "buys": 48,
+      "sells": 30,
+      "closed": 30,
       "win": 8
     },
     "regime_tier": 0.2,
     "tier_desc": "深度熊市(HS300<MA120且MA120下行) → 目标2成(实测该档暴露≈60%)",
-    "last_bar_date": "2026-12-25",
+    "last_bar_date": "2026-12-28",
     "gate": {
-      "closed": 28,
+      "closed": 30,
       "need": 30,
-      "nav_dev_pp": 5.52,
+      "nav_dev_pp": 5.34,
       "max_dev_pp": 3.0,
       "armed": false,
-      "note": "影子模式：清单仅记账，不构成下单指令。已了结 28/30 笔，净值偏离影子 5.52pp/≤3pp"
+      "note": "影子模式：清单仅记账，不构成下单指令。已了结 30/30 笔，净值偏离影子 5.34pp/≤3pp"
     },
     "orders": {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "mode": "shadow",
       "sell": [
         {
-          "code": "sh603768",
-          "name": "常青股份",
+          "code": "sz300084",
+          "name": "海默科技",
           "shares": 100,
-          "price_ref": 9.15,
-          "amount": 915.0,
-          "pnl": 47.23,
-          "pnl_pct": 5.45,
-          "reason": "持有满 20 交易日"
+          "price_ref": 5.85,
+          "amount": 585.0,
+          "pnl": -112.96,
+          "pnl_pct": -16.21,
+          "reason": "止损 -15%（前收 5.87 ≤ 5.92）"
         },
         {
-          "code": "sh603161",
-          "name": "科华控股",
-          "shares": 100,
-          "price_ref": 10.98,
-          "amount": 1098.0,
-          "pnl": -8.41,
-          "pnl_pct": -0.76,
-          "reason": "持有满 20 交易日"
-        },
-        {
-          "code": "sz000892",
-          "name": "欢瑞世纪",
-          "shares": 500,
-          "price_ref": 1.76,
-          "amount": 880.0,
-          "pnl": -298.11,
-          "pnl_pct": -25.34,
-          "reason": "止损 -15%（前收 1.95 ≤ 2.00）"
+          "code": "sh600533",
+          "name": "栖霞建设",
+          "shares": 700,
+          "price_ref": 1.1,
+          "amount": 770.0,
+          "pnl": -296.77,
+          "pnl_pct": -27.86,
+          "reason": "止损 -15%（前收 1.22 ≤ 1.29）"
         }
       ],
       "buy": [
         {
-          "code": "sz002221",
-          "name": "东华能源",
-          "shares": 300,
-          "price_ref": 3.01,
-          "amount": 904.17,
-          "pct_of_equity": 1.03,
-          "sell_due": "2027-01-22"
+          "code": "sz000820",
+          "name": "神雾节能",
+          "shares": 600,
+          "price_ref": 1.77,
+          "amount": 1063.38,
+          "pct_of_equity": 1.22,
+          "sell_due": "2027-01-25"
         },
         {
-          "code": "sz002302",
-          "name": "西部建设",
+          "code": "sh600807",
+          "name": "济高发展",
+          "shares": 600,
+          "price_ref": 1.67,
+          "amount": 1003.3,
+          "pct_of_equity": 1.15,
+          "sell_due": "2027-01-25"
+        },
+        {
+          "code": "sz000571",
+          "name": "新大洲A",
           "shares": 300,
-          "price_ref": 3.67,
-          "amount": 1102.43,
-          "pct_of_equity": 1.26,
-          "sell_due": "2027-01-22"
+          "price_ref": 3.17,
+          "amount": 952.24,
+          "pct_of_equity": 1.09,
+          "sell_due": "2027-01-25"
+        },
+        {
+          "code": "sh600876",
+          "name": "凯盛新能",
+          "shares": 200,
+          "price_ref": 5.12,
+          "amount": 1025.33,
+          "pct_of_equity": 1.17,
+          "sell_due": "2027-01-25"
         }
       ]
     },
     "snapshot": {
-      "equity": 87653.54,
-      "cash": 73028.54,
-      "mv": 14625.0,
-      "exposure_pct": 16.69,
+      "equity": 87489.85,
+      "cash": 70336.85,
+      "mv": 17153.0,
+      "exposure_pct": 19.61,
       "cap_pct": 20.0,
-      "per_val": 1169.27,
-      "n_pos": 16,
+      "per_val": 1165.48,
+      "n_pos": 18,
       "real_equity": 90923.4,
       "real_cash": 90923.4,
-      "real_asof": "2026-12-25 收盘"
+      "real_asof": "2026-12-28 收盘"
     },
     "holdings": [
+      {
+        "code": "sz000820",
+        "name": "神雾节能",
+        "shares": 600,
+        "entry": 1.77,
+        "last_px": 1.86,
+        "mv": 1116.0,
+        "pnl_pct": 5.08,
+        "hold_days": 0,
+        "sell_due": "2027-01-25"
+      },
       {
         "code": "sz002506",
         "name": "协鑫集成",
         "shares": 800,
         "entry": 1.47,
-        "last_px": 1.33,
-        "mv": 1064.0,
-        "pnl_pct": -9.52,
-        "hold_days": 6,
+        "last_px": 1.37,
+        "mv": 1096.0,
+        "pnl_pct": -6.8,
+        "hold_days": 7,
         "sell_due": "2027-01-14"
-      },
-      {
-        "code": "sh600117",
-        "name": "西宁特钢",
-        "shares": 700,
-        "entry": 1.65,
-        "last_px": 1.52,
-        "mv": 1064.0,
-        "pnl_pct": -7.88,
-        "hold_days": 4,
-        "sell_due": "2027-01-18"
       },
       {
         "code": "sz002302",
         "name": "西部建设",
         "shares": 300,
         "entry": 3.67,
-        "last_px": 3.54,
-        "mv": 1062.0,
-        "pnl_pct": -3.54,
-        "hold_days": 0,
+        "last_px": 3.56,
+        "mv": 1068.0,
+        "pnl_pct": -3.0,
+        "hold_days": 1,
         "sell_due": "2027-01-22"
+      },
+      {
+        "code": "sh600117",
+        "name": "西宁特钢",
+        "shares": 700,
+        "entry": 1.65,
+        "last_px": 1.5,
+        "mv": 1050.0,
+        "pnl_pct": -9.09,
+        "hold_days": 5,
+        "sell_due": "2027-01-18"
       },
       {
         "code": "sh600981",
@@ -100165,51 +100212,84 @@
         "last_px": 1.74,
         "mv": 1044.0,
         "pnl_pct": -7.45,
-        "hold_days": 2,
+        "hold_days": 3,
         "sell_due": "2027-01-20"
       },
       {
-        "code": "sz000517",
-        "name": "荣安地产",
-        "shares": 700,
-        "entry": 1.57,
-        "last_px": 1.46,
-        "mv": 1022.0,
-        "pnl_pct": -7.01,
-        "hold_days": 3,
-        "sell_due": "2027-01-19"
+        "code": "sh600876",
+        "name": "凯盛新能",
+        "shares": 200,
+        "entry": 5.12,
+        "last_px": 5.18,
+        "mv": 1036.0,
+        "pnl_pct": 1.17,
+        "hold_days": 0,
+        "sell_due": "2027-01-25"
       },
       {
-        "code": "sz000761",
-        "name": "本钢板材",
+        "code": "sh600807",
+        "name": "济高发展",
         "shares": 600,
-        "entry": 1.8,
+        "entry": 1.67,
         "last_px": 1.67,
         "mv": 1002.0,
-        "pnl_pct": -7.22,
-        "hold_days": 3,
-        "sell_due": "2027-01-19"
+        "pnl_pct": 0.0,
+        "hold_days": 0,
+        "sell_due": "2027-01-25"
       },
       {
         "code": "sh600935",
         "name": "华塑股份",
         "shares": 600,
         "entry": 1.76,
-        "last_px": 1.65,
-        "mv": 990.0,
-        "pnl_pct": -6.25,
-        "hold_days": 6,
+        "last_px": 1.66,
+        "mv": 996.0,
+        "pnl_pct": -5.68,
+        "hold_days": 7,
         "sell_due": "2027-01-14"
+      },
+      {
+        "code": "sz000761",
+        "name": "本钢板材",
+        "shares": 600,
+        "entry": 1.8,
+        "last_px": 1.63,
+        "mv": 978.0,
+        "pnl_pct": -9.44,
+        "hold_days": 4,
+        "sell_due": "2027-01-19"
+      },
+      {
+        "code": "sz000571",
+        "name": "新大洲A",
+        "shares": 300,
+        "entry": 3.17,
+        "last_px": 3.23,
+        "mv": 969.0,
+        "pnl_pct": 1.89,
+        "hold_days": 0,
+        "sell_due": "2027-01-25"
+      },
+      {
+        "code": "sz000517",
+        "name": "荣安地产",
+        "shares": 700,
+        "entry": 1.57,
+        "last_px": 1.37,
+        "mv": 959.0,
+        "pnl_pct": -12.74,
+        "hold_days": 4,
+        "sell_due": "2027-01-19"
       },
       {
         "code": "sh603818",
         "name": "曲美家居",
         "shares": 400,
         "entry": 2.67,
-        "last_px": 2.4,
-        "mv": 960.0,
-        "pnl_pct": -10.11,
-        "hold_days": 11,
+        "last_px": 2.39,
+        "mv": 956.0,
+        "pnl_pct": -10.49,
+        "hold_days": 12,
         "sell_due": "2027-01-07"
       },
       {
@@ -100217,10 +100297,10 @@
         "name": "宝鹰股份",
         "shares": 500,
         "entry": 2.08,
-        "last_px": 1.87,
-        "mv": 935.0,
-        "pnl_pct": -10.1,
-        "hold_days": 6,
+        "last_px": 1.9,
+        "mv": 950.0,
+        "pnl_pct": -8.65,
+        "hold_days": 7,
         "sell_due": "2027-01-14"
       },
       {
@@ -100228,54 +100308,43 @@
         "name": "京基智农",
         "shares": 100,
         "entry": 10.02,
-        "last_px": 9.16,
-        "mv": 916.0,
-        "pnl_pct": -8.58,
-        "hold_days": 2,
+        "last_px": 9.22,
+        "mv": 922.0,
+        "pnl_pct": -7.98,
+        "hold_days": 3,
         "sell_due": "2027-01-20"
-      },
-      {
-        "code": "sz002221",
-        "name": "东华能源",
-        "shares": 300,
-        "entry": 3.01,
-        "last_px": 3.01,
-        "mv": 903.0,
-        "pnl_pct": 0.0,
-        "hold_days": 0,
-        "sell_due": "2027-01-22"
       },
       {
         "code": "sz002200",
         "name": "交投生态",
         "shares": 200,
         "entry": 4.74,
-        "last_px": 4.45,
-        "mv": 890.0,
-        "pnl_pct": -6.12,
-        "hold_days": 1,
+        "last_px": 4.5,
+        "mv": 900.0,
+        "pnl_pct": -5.06,
+        "hold_days": 2,
         "sell_due": "2027-01-21"
       },
       {
-        "code": "sh600533",
-        "name": "栖霞建设",
-        "shares": 700,
-        "entry": 1.52,
-        "last_px": 1.22,
-        "mv": 854.0,
-        "pnl_pct": -19.74,
-        "hold_days": 4,
-        "sell_due": "2027-01-18"
+        "code": "sz002221",
+        "name": "东华能源",
+        "shares": 300,
+        "entry": 3.01,
+        "last_px": 2.71,
+        "mv": 813.0,
+        "pnl_pct": -9.97,
+        "hold_days": 1,
+        "sell_due": "2027-01-22"
       },
       {
         "code": "sz300384",
         "name": "三联虹普",
         "shares": 100,
         "entry": 7.72,
-        "last_px": 7.35,
-        "mv": 735.0,
-        "pnl_pct": -4.79,
-        "hold_days": 4,
+        "last_px": 7.46,
+        "mv": 746.0,
+        "pnl_pct": -3.37,
+        "hold_days": 5,
         "sell_due": "2027-01-18"
       },
       {
@@ -100283,200 +100352,55 @@
         "name": "天山股份",
         "shares": 300,
         "entry": 2.25,
-        "last_px": 1.99,
-        "mv": 597.0,
-        "pnl_pct": -11.56,
-        "hold_days": 15,
+        "last_px": 1.84,
+        "mv": 552.0,
+        "pnl_pct": -18.22,
+        "hold_days": 16,
         "sell_due": "2027-01-01"
-      },
-      {
-        "code": "sz300084",
-        "name": "海默科技",
-        "shares": 100,
-        "entry": 6.96,
-        "last_px": 5.87,
-        "mv": 587.0,
-        "pnl_pct": -15.66,
-        "hold_days": 6,
-        "sell_due": "2027-01-14"
       }
     ],
-    "stale": true
+    "stale": false
   },
   "market": {
     "updated": "2026-12-28",
     "indices": [
       {
         "name": "上证指数",
-        "code": "sh000001",
+        "code": "000001",
         "price": 3553.67,
         "chg_pct": -0.11,
-        "up": 881,
-        "down": 1381
+        "up": null,
+        "down": null
       },
       {
         "name": "深证成指",
-        "code": "sz399001",
+        "code": "399001",
         "price": 10274.88,
         "chg_pct": -0.34,
-        "up": 1043,
-        "down": 1804
+        "up": null,
+        "down": null
       },
       {
         "name": "创业板指",
-        "code": "sz399006",
+        "code": "399006",
         "price": 2194.4,
         "chg_pct": 0.23,
-        "up": 479,
-        "down": 903
+        "up": null,
+        "down": null
       },
       {
         "name": "科创50",
-        "code": "sh000688",
+        "code": "000688",
         "price": 1212.07,
         "chg_pct": -1.83,
-        "up": 11,
-        "down": 37
+        "up": null,
+        "down": null
       }
     ],
-    "breadth": {
-      "up": 1924,
-      "down": 3185,
-      "flat": null,
-      "limit_up": null,
-      "limit_down": null,
-      "total": 5570
-    },
-    "sectors_up": [
-      {
-        "name": "通信设备",
-        "chg_pct": 0.93,
-        "amount": 2120918016.0
-      },
-      {
-        "name": "电力",
-        "chg_pct": 0.78,
-        "amount": -18566160.0
-      },
-      {
-        "name": "公用事业",
-        "chg_pct": 0.42,
-        "amount": -148108864.0
-      },
-      {
-        "name": "铁路公路",
-        "chg_pct": 0.35,
-        "amount": 92606800.0
-      },
-      {
-        "name": "煤炭",
-        "chg_pct": -0.1,
-        "amount": -355031360.0
-      },
-      {
-        "name": "农林牧渔",
-        "chg_pct": -0.37,
-        "amount": -707907424.0
-      }
-    ],
-    "sectors_down": [
-      {
-        "name": "航空机场",
-        "chg_pct": -0.84,
-        "amount": -809280.0
-      },
-      {
-        "name": "水泥",
-        "chg_pct": -0.8,
-        "amount": -36487055.0
-      },
-      {
-        "name": "食品饮料",
-        "chg_pct": -0.79,
-        "amount": -353092640.0
-      },
-      {
-        "name": "纺织服饰",
-        "chg_pct": -0.75,
-        "amount": -62564720.0
-      },
-      {
-        "name": "家居用品",
-        "chg_pct": -0.59,
-        "amount": -10939206.0
-      },
-      {
-        "name": "物流",
-        "chg_pct": -0.38,
-        "amount": -11830075.0
-      }
-    ],
-    "sector_flow": {
-      "in": [
-        {
-          "name": "通信设备",
-          "chg_pct": 0.93,
-          "flow": 2120918016.0
-        },
-        {
-          "name": "元件",
-          "chg_pct": 1.04,
-          "flow": 740792896.0
-        },
-        {
-          "name": "玻璃玻纤",
-          "chg_pct": 2.16,
-          "flow": 334144224.0
-        },
-        {
-          "name": "通用设备",
-          "chg_pct": -0.1,
-          "flow": 271249792.0
-        },
-        {
-          "name": "塑料",
-          "chg_pct": -0.22,
-          "flow": 162475456.0
-        },
-        {
-          "name": "专用设备",
-          "chg_pct": 0.11,
-          "flow": 134328400.0
-        }
-      ],
-      "out": [
-        {
-          "name": "证券Ⅱ",
-          "chg_pct": -0.04,
-          "flow": -708638944.0
-        },
-        {
-          "name": "贵金属",
-          "chg_pct": -3.37,
-          "flow": -805906016.0
-        },
-        {
-          "name": "汽车零部件",
-          "chg_pct": -1.6,
-          "flow": -1161669856.0
-        },
-        {
-          "name": "传媒",
-          "chg_pct": -1.21,
-          "flow": -1500851072.0
-        },
-        {
-          "name": "软件开发",
-          "chg_pct": -1.19,
-          "flow": -1510987008.0
-        },
-        {
-          "name": "有色金属",
-          "chg_pct": -0.79,
-          "flow": -1671442176.0
-        }
-      ]
-    },
+    "breadth": null,
+    "sectors_up": [],
+    "sectors_down": [],
+    "sector_flow": null,
     "limit_stats": {
       "limit_up": 44,
       "max_height": 3,
@@ -100514,12 +100438,8 @@
       ],
       "note": "近5日持续上榜≥3日视为走强"
     },
-    "sentiment": {
-      "temp": 32.3,
-      "level": "谨慎",
-      "note": "跌多涨少，注意风险"
-    },
-    "source": "东方财富 push2delay"
+    "sentiment": null,
+    "source": "腾讯 gtimg（东财不可达兜底）"
   },
   "risk": {
     "rules": {
