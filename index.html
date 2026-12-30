@@ -899,6 +899,8 @@
   <div class="dpick" id="dailyPick" style="display:none"></div>
   <!-- ★ 六因子镜像组合（独立篮子通道，与主账户台账隔离）2026-11-04 -->
   <div class="dpick" id="sfMirror" style="display:none"></div>
+  <!-- ★ V2 集中三股反转型虚拟盘（独立账户，2026-12-30） -->
+  <div class="dpick" id="v2Paper" style="display:none"></div>
   <!-- 账户总览（需求1/2）：大字号 + 红绿色块 -->
   <div class="acct" id="acct"></div>
   <!-- 绩效体检（P0-1 期望值/盈亏比/回撤/连败 + P0-2 样本量护栏 + P0-3 仓位预算） -->
@@ -1756,6 +1758,7 @@ function render(){
   renderTodo();
   renderDailyPick();
   renderSfMirror();
+  renderV2Paper();
 }
 
 /* ===== 六因子镜像组合（2026-11-04 新增）=====
@@ -1806,6 +1809,42 @@ function toggleSfm(){
   el.classList.toggle('folded', next);
   STATE.sfmKey=el.dataset.sfKey||'';
   STATE.sfmFolded=next;
+}
+
+/* ===== V2「集中三股反转型」虚拟盘（2026-12-30 新增）=====
+   数据源：中台 picks/v2_paper.json（paper_v2.py 每日落盘）。
+   独立账户、只作观察，不参与主账户/每日唯一推荐的裁决。
+   为什么单独一张卡：V1 篮子实测暴露 60%+、容量冻结；V2 改为最多3只等权 +
+   HS300<MA120 清仓 + 止损-7% / 止盈+20% / 持满20日，9年回测 年化+27.0%/MDD-26.2%。 */
+function renderV2Paper(){
+  const el=document.getElementById('v2Paper'); if(!el) return;
+  const d=STATE.data && STATE.data.v2_paper;
+  if(!d){ el.style.display='none'; return; }
+  el.style.display='';
+  const open=!!d.gate_open;
+  const pos=(d.positions||[]), cand=(d.candidates||[]);
+  const brief=open?`持仓 ${d.n_pos||0} 只 · 敞口 ${fmt(d.exposure_pct,1)}%`:`闸门关闭 · 空仓`;
+  const posRows=pos.map(x=>`<div class="dp-kv"><span>${esc(x.code)} ${esc(x.name||'')}</span>
+      <b>${x.shares}股 @${fmt(x.entry)} → ${fmt(x.last)} <span class="${x.pnl_pct>=0?'up':'dn'}">${x.pnl_pct>=0?'+':''}${fmt(x.pnl_pct,2)}%</span>
+      <span style="font-size:10px;opacity:.6"> 持${x.hold_days}日 止${fmt(x.stop)}/盈${fmt(x.tp)}</span></b></div>`).join('');
+  const candRows=cand.map((x,i)=>`<div class="dp-kv"><span>#${i+1} ${esc(x.code)} ${esc(x.name||'')}${x.held?'（已持有）':''}</span>
+      <b>${fmt(x.price)} · 分${fmt(x.score,2)}</b></div>`).join('');
+  el.className='dpick '+(open?'pick':'no');
+  el.innerHTML=`
+    <div class="dp-h">
+      <span class="dp-tag ${open?'pick':'no'}">V2 三股反转</span>
+      <span class="dp-brief">${brief}</span>
+      <span style="font-size:10px;opacity:.55">${esc(d.last_date||'')}</span>
+    </div>
+    <div class="dp-full">
+      <div class="dp-price" style="font-size:15px">净值 ¥${fmt(d.nav,0)}
+        <span class="${(d.nav_pct||0)>=0?'up':'dn'}" style="font-size:12px">${(d.nav_pct||0)>=0?'+':''}${fmt(d.nav_pct,2)}%</span>
+        <span style="font-size:11px;opacity:.6;font-weight:400"> · HS300 ${fmt(d.hs300,2)} vs MA120 ${fmt(d.ma120,2)}（${fmt(d.gate_gap_pct,2)}%）</span>
+      </div>
+      ${open?`<div style="font-size:12px;font-weight:700;margin:6px 0 3px">闸门开启 · 前 3 候选（次日开盘买）</div>${candRows||'<div class="dp-reason">无候选</div>'}${pos.length?`<div style="font-size:12px;font-weight:700;margin:6px 0 3px">当前持仓 ${pos.length} 只</div>${posRows}`:''}`
+        :`<div class="dp-reason">闸门关闭（HS300 ${fmt(d.hs300,2)} &lt; MA120 ${fmt(d.ma120,2)}，差 ${fmt(d.gate_gap_pct,2)}%）→ 不开新仓、持有现金。</div>`}
+      <div class="dp-foot">规则：${esc(d.rule||'')}。9年回测 年化 +27.0% / MDD -26.2%（最低5元佣金）。独立账户，不并入主台账；已成交 ${d.trades_count||0} 笔。</div>
+    </div>`;
 }
 
 /* ===== 出场纪律提醒（2026-09-28 新增）=====
@@ -3305,7 +3344,7 @@ const CACHE_KEY='wb_picks_v1';
 const DATA_URL = "https://cdn.jsdelivr.net/gh/zhangjin1987/stock-dashboard-data@main/picks.json";
 const DATA_BASE = DATA_URL.replace(/picks\.json(\?.*)?$/, '');  // 数据目录基址（含末尾 /）
 // 构建时由 build_dashboard.py 注入：当前带时间戳数据文件名（URL 永远全新，根治 webview 缓存旧数据）
-const DATA_FILE = "picks.20261230_160613.json";
+const DATA_FILE = "picks.20261230_161048.json";
 let DATA_SRC="local"; // 'cdn' = jsDelivr 动态源；'local' = CloudStudio 本地快照回退
 // 2026-08-27(续)：带时间戳数据文件请求 —— 每次部署文件名不同，URL 全新，手机 webview 无法命中旧缓存
 // 取数容错（2026-11-06 修复）：cdn.jsdelivr.net 边缘对 ~5.8MB 数据文件偶发返回 **HTTP 200 但响应体截断**
