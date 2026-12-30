@@ -1843,6 +1843,7 @@ function renderV2Paper(){
       </div>
       ${open?`<div style="font-size:12px;font-weight:700;margin:6px 0 3px">闸门开启 · 前 3 候选（次日开盘买）</div>${candRows||'<div class="dp-reason">无候选</div>'}${pos.length?`<div style="font-size:12px;font-weight:700;margin:6px 0 3px">当前持仓 ${pos.length} 只</div>${posRows}`:''}`
         :`<div class="dp-reason">闸门关闭（HS300 ${fmt(d.hs300,2)} &lt; MA120 ${fmt(d.ma120,2)}，差 ${fmt(d.gate_gap_pct,2)}%）→ 不开新仓、持有现金。</div>`}
+      ${open&&d.live_plan?`<div class="dp-reason" style="margin-top:4px">${esc(d.live_plan)}</div>`:''}
       <div class="dp-foot">规则：${esc(d.rule||'')}。9年回测 年化 +27.0% / MDD -26.2%（最低5元佣金）。独立账户，不并入主台账；已成交 ${d.trades_count||0} 笔。</div>
     </div>`;
 }
@@ -3344,7 +3345,7 @@ const CACHE_KEY='wb_picks_v1';
 const DATA_URL = "https://cdn.jsdelivr.net/gh/zhangjin1987/stock-dashboard-data@main/picks.json";
 const DATA_BASE = DATA_URL.replace(/picks\.json(\?.*)?$/, '');  // 数据目录基址（含末尾 /）
 // 构建时由 build_dashboard.py 注入：当前带时间戳数据文件名（URL 永远全新，根治 webview 缓存旧数据）
-const DATA_FILE = "picks.20261230_161048.json";
+const DATA_FILE = "picks.20261230_164029.json";
 let DATA_SRC="local"; // 'cdn' = jsDelivr 动态源；'local' = CloudStudio 本地快照回退
 // 2026-08-27(续)：带时间戳数据文件请求 —— 每次部署文件名不同，URL 全新，手机 webview 无法命中旧缓存
 // 取数容错（2026-11-06 修复）：cdn.jsdelivr.net 边缘对 ~5.8MB 数据文件偶发返回 **HTTP 200 但响应体截断**
